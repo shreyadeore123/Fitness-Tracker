@@ -1,0 +1,12 @@
+.home { display: grid; gap: 24px; }
+.hero { text-align: center; padding: 72px 20px; border-radius: 24px; color: #fff;
+  background: linear-gradient(135deg, #4338ca, #0f766e); }
+.hero h1 { font-size: clamp(2rem, 6vw, 3.4rem); margin: 0 0 12px; }
+.hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
+.hero-btn { padding: 12px 28px; border-radius: 999px; background: #fff; color: #312e81;
+  font-weight: 700; text-decoration: none; border: 2px solid #fff; }
+.hero-btn-outline { background: transparent; color: #fff; }
+.features { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.feature { padding: 22px; border-radius: 16px; border: 1px solid rgba(128,128,128,.3); transition: transform .2s; }
+.feature:hover { transform: translateY(-4px); }
+.feature span { font-size: 2rem; }

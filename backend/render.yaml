@@ -1,0 +1,27 @@
+databases:
+  - name: pulse-fitness-db
+    plan: free
+    databaseName: pulse_fitness
+    user: pulse_fitness
+
+services:
+  - type: web
+    name: pulse-fitness-api
+    runtime: python
+    plan: free
+    buildCommand: ./build.sh
+    startCommand: gunicorn fitness_tracker.wsgi:application --bind 0.0.0.0:$PORT
+    healthCheckPath: /api/healthcheck/
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: pulse-fitness-db
+          property: connectionString
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DJANGO_DEBUG
+        value: "False"
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false
