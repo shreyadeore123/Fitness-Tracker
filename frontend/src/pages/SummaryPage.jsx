@@ -51,7 +51,7 @@ const SummaryPage = () => {
     <section className="summary-page">
       <header className="summary-header">
         <div>
-          <span className="summary-eyebrow">FITTRACK / OVERVIEW</span>
+          <span className="summary-eyebrow">FITNESS TRACKER / OVERVIEW</span>
           <h1>Your Fitness Summary</h1>
           <p>
             A complete overview of your workouts, daily activity and health.

@@ -32,7 +32,7 @@ const Layout = ({ children }) => {
       <div className="auth-layout">
         <div className="auth-brand">
           <div className="brand-logo">F</div>
-          <span>FitTrack</span>
+          <span>Fitness Tracker</span>
         </div>
         <main className="auth-main">{children}</main>
         <footer className="auth-footer">
@@ -49,7 +49,7 @@ const Layout = ({ children }) => {
           <div className="sidebar-brand">
             <div className="brand-logo">F</div>
             <div>
-              <div className="brand-text">FitTrack</div>
+              <div className="brand-text">Fitness Tracker</div>
               <div className="brand-subtitle">HEALTH & FITNESS</div>
             </div>
           </div>
@@ -94,7 +94,7 @@ const Layout = ({ children }) => {
         <header className="topbar">
           <div>
             <div className="topbar-title">
-              {isAuthenticated ? 'Fitness Dashboard' : 'FitTrack'}
+              {isAuthenticated ? 'Fitness Dashboard' : 'Fitness Tracker'}
             </div>
             <div className="topbar-subtitle">
               Your daily health companion

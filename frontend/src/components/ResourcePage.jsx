@@ -107,7 +107,7 @@ const ResourcePage = ({ title, subtitle, endpoint, fields, columns }) => {
     <section className="resource-page">
       <header className="resource-header">
         <div>
-          <span className="resource-eyebrow">FITTRACK / TRACKER</span>
+          <span className="resource-eyebrow">FITNESS TRACKER</span>
           <h1>{title}</h1>
           <p>{subtitle}</p>
         </div>

@@ -46,7 +46,7 @@ const ProgressPage = () => {
     <section className="progress-page">
       <header className="progress-header">
         <div>
-          <span className="progress-eyebrow">FITTRACK / YOUR JOURNEY</span>
+          <span className="progress-eyebrow">FITNESS TRACKER / YOUR JOURNEY</span>
           <h1>Your Progress</h1>
           <p>
             Every workout and every step takes you closer to your fitness goals.
